@@ -1,0 +1,49 @@
+ul {
+  font-size: 22px;
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 15px;
+}
+
+a {
+  color: #4338CA;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #14B8A6;
+  text-decoration: underline;
+}
+
+.add-button {
+  display: inline-block;
+  background-color: #4338CA;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.add-button:hover {
+  background-color: #3730A3;
+  color: white;
+  text-decoration: none;
+}
+
+.delete-button {
+  background-color: #DC2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  margin-left: 15px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background-color: #991B1B;
+}

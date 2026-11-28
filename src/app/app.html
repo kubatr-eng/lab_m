@@ -1,0 +1,39 @@
+<style>
+  :host {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  header {
+    background-color: #4338CA;
+    color: white;
+    text-align: left;
+    padding: 20px;
+  }
+
+  .router-outlet {
+    background-color: #F1F5F9;
+    color: #1E293B;
+    padding: 25px;
+    flex: 1;
+  }
+
+  footer {
+    background-color: #1E293B;
+    color: white;
+    text-align: left;
+    padding: 15px;
+  }
+</style>
+
+<header>
+  <h1>Local Storage Contact List</h1>
+</header>
+
+<div class="router-outlet">
+  <router-outlet></router-outlet>
+</div>
+
+<footer>Jakub Truchel</footer>
