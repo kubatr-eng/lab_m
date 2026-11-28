@@ -1,0 +1,72 @@
+@baseUrl = http://localhost:53499/todos
+
+### GET list of tasks
+GET {{baseUrl}}
+Accept: application/json
+
+### GET list of non-completed tasks
+GET {{baseUrl}}?completed=false
+Accept: application/json
+
+### GET list of completed tasks
+GET {{baseUrl}}?completed=true
+Accept: application/json
+
+### GET list of active tasks
+GET {{baseUrl}}?archived=false
+Accept: application/json
+
+### GET list of archived tasks
+GET {{baseUrl}}?archived=true
+Accept: application/json
+
+### GET list of tasks sorted by ID ASC
+GET {{baseUrl}}?_sort=id&_order=asc
+Accept: application/json
+
+### GET list of tasks sorted by ID DESC
+GET {{baseUrl}}?_sort=id&_order=desc
+Accept: application/json
+
+### GET single task
+GET {{baseUrl}}/1
+Accept: application/json
+
+### POST new task
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+    "id": "3",
+    "title": "First Task",
+    "deadline": "2030-01-01",
+    "completed": false,
+    "archived": false
+}
+
+### PUT completed task
+PUT {{baseUrl}}/a66-pKHadTo
+Content-Type: application/json
+
+{
+  "id": "a66-pKHadTo",
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### PUT archived task
+PUT {{baseUrl}}/a66-pKHadTo
+Content-Type: application/json
+
+{
+  "id": "a66-pKHadTo",
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}
+
+### DELETE task
+DELETE {{baseUrl}}/614ptPqYSuA
