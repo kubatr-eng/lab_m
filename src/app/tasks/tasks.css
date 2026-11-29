@@ -35,15 +35,9 @@
   margin-left: 20px;
 }
 
-.actions input {
-  width: 20px;
-  height: 20px;
-  accent-color: #4338CA;
-  cursor: pointer;
-}
 .new-task {
   display: flex;
-  align-items: end;
+  align-items: flex-start;
   flex-wrap: wrap;
   gap: 15px;
   background-color: white;
@@ -53,23 +47,6 @@
   box-shadow: 0 4px 10px #00000015;
 }
 
-.form-group {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.form-group label {
-  color: #334155;
-  font-weight: bold;
-}
-
-.form-group input {
-  padding: 10px;
-  font-size: 16px;
-  border: 1px solid #CBD5E1;
-  border-radius: 6px;
-}
 
 button {
   background-color: #4338CA;
@@ -105,4 +82,58 @@ button:hover {
 
 .archive-button:hover {
   background-color: #115E59;
+}
+
+.new-task .add-task-button:not(:disabled) {
+  background-color: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+}
+
+.new-task .archive-button:not(:disabled) {
+  background-color: var(--mat-sys-tertiary);
+  color: var(--mat-sys-on-tertiary);
+}
+.new-task mat-form-field {
+  flex: 1 1 220px;
+  min-width: 180px;
+}
+.new-task button {
+  height: 56px;
+  margin-top: 0;
+}
+
+.task-card {
+  display: block;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  padding: 10px;
+  background-color: var(--mat-sys-surface-container-low);
+  color: var(--mat-sys-on-surface);
+}
+
+.task-card mat-card-title {
+  font-size: 18px;
+}
+
+.task-card.completed {
+  opacity: 0.65;
+}
+
+.task-card.completed mat-card-title {
+  text-decoration: line-through;
+}
+
+/* Kolor tekstu w polach Title i Deadline */
+.new-task .mat-mdc-form-field {
+  --mat-form-field-outlined-input-text-color:
+    light-dark(#1B1B1F, #9CA3AF);
+
+  --mat-form-field-outlined-label-text-color:
+    light-dark(#49454F, #9CA3AF);
+
+  --mat-form-field-outlined-hover-label-text-color:
+    light-dark(#1B1B1F, #A0A8B4);
+
+  --mat-form-field-outlined-focus-label-text-color:
+    var(--mat-sys-primary);
 }

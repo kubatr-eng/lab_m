@@ -53,3 +53,15 @@ h2 {
 .delete-button:hover {
   background-color: #991B1B;
 }
+.task-card {
+  display: block;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  padding: 10px;
+  background-color: var(--mat-sys-surface-container-low);
+  color: var(--mat-sys-on-surface);
+}
+
+.task-card mat-card-title {
+  font-size: 18px;
+}

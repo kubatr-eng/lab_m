@@ -4,8 +4,22 @@
       "id": "2",
       "title": "Hello Again World",
       "deadline": "2000-01-01",
+      "completed": true,
+      "archived": true
+    },
+    {
+      "title": "Nowe zadanie",
+      "deadline": "2026-12-26",
+      "completed": true,
+      "archived": false,
+      "id": "YcVmcjQz1cc"
+    },
+    {
+      "title": "Nowe zadanie2",
+      "deadline": "2027-01-21",
       "completed": false,
-      "archived": false
+      "archived": false,
+      "id": "sLtYrMzbQk4"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
